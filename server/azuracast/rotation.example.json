@@ -1,0 +1,14 @@
+{
+  "_comment": "Copy to rotation.json and edit. Used by scripts/setup_rotation.py. Weights only compete among 'default' playlists; scheduled types (once_per_x_songs) fire on their own count. Weight is per PLAYLIST, so a small playlist with a high weight plays each of its songs far more often: weight / song count is the number to watch.",
+  "station_id": 1,
+  "duplicate_prevention_time_range": 120,
+  "playlists": [
+    { "name": "Heavy",  "type": "default", "weight": 3, "order": "shuffle", "avoid_duplicates": true, "m3u": "Heavy.m3u" },
+    { "name": "Medium", "type": "default", "weight": 6, "order": "shuffle", "avoid_duplicates": true, "m3u": "Medium.m3u" },
+    { "name": "Light",  "type": "default", "weight": 4, "order": "shuffle", "avoid_duplicates": true, "m3u": "Light.m3u" },
+    { "name": "Fringe", "type": "once_per_x_songs", "play_per_songs": 4, "weight": 3, "order": "shuffle", "avoid_duplicates": true, "m3u": "Fringe.m3u" },
+
+    { "name": "Station IDs",      "type": "once_per_x_songs", "play_per_songs": 3,  "is_jingle": true, "order": "shuffle", "m3u": "Station IDs.m3u" },
+    { "name": "Station IDs Long", "type": "once_per_x_songs", "play_per_songs": 10, "is_jingle": true, "order": "shuffle", "m3u": "Station IDs Long.m3u" }
+  ]
+}

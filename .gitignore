@@ -1,0 +1,50 @@
+# ---- Audio: no music, station IDs, sweepers or recordings, ever ----
+*.mp3
+*.m4a
+*.m4p
+*.aac
+*.flac
+*.wav
+*.aif
+*.aiff
+*.ogg
+*.opus
+*.wma
+*.band/
+
+# ---- Personal data: playlists, exports, reports, secrets ----
+*.csv
+*.m3u
+*.m3u8
+*.pls
+out/
+match-report.md
+rotation.json
+gains.csv
+*.env
+.env*
+*.pem
+*.key
+id_*
+*.mobileprovision
+*.p12
+*.cer
+
+# ---- Xcode user data and build output ----
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.ipa
+*.xcarchive/
+*.dSYM/
+*.dSYM.zip
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ---- macOS ----
+.DS_Store
